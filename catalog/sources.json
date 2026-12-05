@@ -1,0 +1,37 @@
+[
+  {
+    "id": "parafia",
+    "title": "Наша Парафія — Святоотцівські твори",
+    "url": "https://parafia.org.ua/biblioteka/svyatoottsivski-tvory/",
+    "kind": "web",
+    "rights": "unreviewed"
+  },
+  {
+    "id": "apostolic-fathers",
+    "title": "Апостольські мужі",
+    "url": "https://github.com/famous37/apostolic-fathers-upckp-android",
+    "kind": "repository",
+    "rights": "unreviewed"
+  },
+  {
+    "id": "apologists",
+    "title": "Апологети",
+    "url": "https://github.com/famous37/apologists-upckp-android",
+    "kind": "repository",
+    "rights": "unreviewed"
+  },
+  {
+    "id": "tertullian",
+    "title": "Тертуліан — український переклад",
+    "url": "https://github.com/famous37/tertullian-ua",
+    "kind": "repository",
+    "rights": "unreviewed"
+  },
+  {
+    "id": "hippolytus",
+    "title": "Іполит Римський — Тлумачення на Даниїла",
+    "url": "https://github.com/famous37/bibliia-upckp-android/tree/hippolytus-daniel-source/research/hippolytus-daniel",
+    "kind": "repository",
+    "rights": "unreviewed"
+  }
+]
