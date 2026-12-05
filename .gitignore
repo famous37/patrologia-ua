@@ -1,0 +1,8 @@
+Parafia_Library/
+private/
+build/
+__pycache__/
+*.pyc
+*.sqlite3
+*.sqlite3-*
+.env
